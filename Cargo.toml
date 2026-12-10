@@ -1,6 +1,6 @@
 [package]
 name = "leap-seconds"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 repository = "https://github.com/darkfireZZ/leap-seconds"
 description = "A leap seconds library - realized as a leap-seconds.list parser"
